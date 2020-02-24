@@ -1,1 +1,1 @@
-![localweather](https://github.com/geraldgsh/weather-app/blob/master/img/localweather-JSFlow.jpg)
+![localweather](https://github.com/geraldgsh/weather-app/blob/master/img/localweather-JS-Flow.jpg)
