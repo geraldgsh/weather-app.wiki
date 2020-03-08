@@ -1,1 +1,1 @@
-s
+![](https://github.com/geraldgsh/weather-app/blob/enhancement/img/webpack-flow.jpg)
